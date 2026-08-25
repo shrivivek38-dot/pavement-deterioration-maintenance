@@ -1,0 +1,15 @@
+{
+  "raw_records": 487234,
+  "matched_2024_current": 47640,
+  "ml_observations": 43065,
+  "best_model": "Random Forest",
+  "best_MAE": 11.31544925372809,
+  "best_RMSE": 22.20828512443364,
+  "best_R2": 0.9148318708181733,
+  "priority_counts": {
+    "Low": 25068,
+    "Moderate": 11190,
+    "High": 7993,
+    "Critical": 3389
+  }
+}
